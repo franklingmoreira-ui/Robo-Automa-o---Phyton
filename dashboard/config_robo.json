@@ -1,0 +1,8 @@
+{
+  "modo": "AUTO",
+  "risco": 2.5,
+  "stop_loss": 1.0,
+  "rsi_min": 40,
+  "rsi_max": 60,
+  "timestamp": "2026-01-23T15:08:04.086668"
+}

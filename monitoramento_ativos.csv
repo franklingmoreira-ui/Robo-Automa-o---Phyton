@@ -1,0 +1,4 @@
+DataHora,Ativo,Operacao,Preco,Volume,Confianca,Motivos,Resultado,Lucro
+2026-01-21 11:28:36,PETR4,COMPRA,32.75,1000.0,0.8,Preço > EMA9 | EMA9 > EMA20 | RSI OK (64.3) | MACD positivo | Volume alto | Tendência forte,Aberto,0.0
+2026-01-21 11:54:09,MGLU3,COMPRA,8.61,1000.0,0.8,Preço > EMA9 | EMA9 > EMA20 | RSI OK (60.0) | MACD positivo | Volume alto | Tendência forte,Aberto,0.0
+2026-01-21 15:44:04,WEGE3,COMPRA,47.53,1000.0,0.8,Preço > EMA9 | EMA9 > EMA20 | RSI OK (69.3) | MACD positivo | Volume alto | Tendência forte,Aberto,0.0

@@ -1,0 +1,13 @@
+{
+  "level": 3,
+  "xp_atual": 100,
+  "xp_proximo_level": 225,
+  "total_trades": 35,
+  "titulo": "Aprendiz",
+  "historico_levels": [
+    {
+      "level": 2,
+      "data": "2026-01-23T14:52:42.293183"
+    }
+  ]
+}

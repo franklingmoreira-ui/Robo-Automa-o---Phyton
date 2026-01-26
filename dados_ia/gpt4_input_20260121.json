@@ -1,0 +1,50 @@
+{
+  "contexto": "Análise de trading diária",
+  "dados_performance": {
+    "total_operacoes": 3,
+    "lucro_total": 0.0,
+    "taxa_acerto": 0.0,
+    "melhor_ativo": "MGLU3"
+  },
+  "operacoes_recentes": [
+    {
+      "DataHora": "2026-01-21 11:28:36",
+      "Ativo": "PETR4",
+      "Operacao": "COMPRA",
+      "Preco": 32.75,
+      "Volume": 1000.0,
+      "Confianca": 0.8,
+      "Motivos": "Preço > EMA9 | EMA9 > EMA20 | RSI OK (64.3) | MACD positivo | Volume alto | Tendência forte",
+      "Resultado": "Aberto",
+      "Lucro": 0.0
+    },
+    {
+      "DataHora": "2026-01-21 11:54:09",
+      "Ativo": "MGLU3",
+      "Operacao": "COMPRA",
+      "Preco": 8.61,
+      "Volume": 1000.0,
+      "Confianca": 0.8,
+      "Motivos": "Preço > EMA9 | EMA9 > EMA20 | RSI OK (60.0) | MACD positivo | Volume alto | Tendência forte",
+      "Resultado": "Aberto",
+      "Lucro": 0.0
+    },
+    {
+      "DataHora": "2026-01-21 15:44:04",
+      "Ativo": "WEGE3",
+      "Operacao": "COMPRA",
+      "Preco": 47.53,
+      "Volume": 1000.0,
+      "Confianca": 0.8,
+      "Motivos": "Preço > EMA9 | EMA9 > EMA20 | RSI OK (69.3) | MACD positivo | Volume alto | Tendência forte",
+      "Resultado": "Aberto",
+      "Lucro": 0.0
+    }
+  ],
+  "perguntas_analise": [
+    "Quais horários foram mais lucrativos?",
+    "Quais ativos tiveram melhor performance?",
+    "Qual estratégia funcionou melhor?",
+    "Quais ajustes recomendar para amanhã?"
+  ]
+}

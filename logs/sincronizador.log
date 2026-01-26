@@ -1,0 +1,52 @@
+2026-01-22 11:24:25,093 - SincronizadorV5.2 -    - Arquivo dashboard/posicoes_abertas.json não encontrado
+2026-01-22 11:24:25,093 - SincronizadorV5.2 -    - Arquivo dashboard/dados_conta.json não encontrado
+2026-01-22 11:24:25,094 - SincronizadorV5.2 -    - Arquivo dashboard/ativos_monitorados.json não encontrado
+2026-01-22 11:24:25,094 - SincronizadorV5.2 - 
+============================================================
+2026-01-22 11:24:25,095 - SincronizadorV5.2 - ============================================================
+2026-01-22 11:34:16,998 - SincronizadorV5.2 - Sistema verificado - OK
+2026-01-22 11:34:16,999 - SincronizadorV5.2 - ============================================================
+2026-01-22 11:34:16,999 - SincronizadorV5.2 - SINCRONIZADOR V5.2.1 - INICIANDO
+2026-01-22 11:34:16,999 - SincronizadorV5.2 - ============================================================
+2026-01-22 11:34:21,215 - SincronizadorV5.2 - MT5 conectado - Login: 1192325035, Server: ClearInvestimentos-DEMO
+2026-01-22 11:34:30,221 - SincronizadorV5.2 - Ciclo 10: 0 posicoes | 2.7ms
+2026-01-22 11:34:40,225 - SincronizadorV5.2 - Ciclo 20: 0 posicoes | 3.3ms
+2026-01-22 11:34:50,228 - SincronizadorV5.2 - Ciclo 30: 0 posicoes | 2.9ms
+2026-01-22 11:34:50,228 - SincronizadorV5.2 - Ciclo 30: 0 posicoes | 29.0s total
+2026-01-22 11:35:00,231 - SincronizadorV5.2 - Ciclo 40: 0 posicoes | 2.6ms
+2026-01-22 11:35:10,236 - SincronizadorV5.2 - Ciclo 50: 0 posicoes | 3.6ms
+2026-01-22 11:35:20,241 - SincronizadorV5.2 - Ciclo 60: 0 posicoes | 3.8ms
+2026-01-22 11:35:20,241 - SincronizadorV5.2 - Ciclo 60: 0 posicoes | 30.0s total
+2026-01-22 11:35:30,244 - SincronizadorV5.2 - Ciclo 70: 0 posicoes | 3.2ms
+2026-01-22 11:35:40,247 - SincronizadorV5.2 - Ciclo 80: 0 posicoes | 3.7ms
+2026-01-22 11:35:50,249 - SincronizadorV5.2 - Ciclo 90: 0 posicoes | 3.6ms
+2026-01-22 11:35:50,250 - SincronizadorV5.2 - Ciclo 90: 0 posicoes | 30.0s total
+2026-01-22 11:40:23,006 - SincronizadorV5.2 - Sistema verificado - OK
+2026-01-22 11:40:23,006 - SincronizadorV5.2 - ============================================================
+2026-01-22 11:40:23,006 - SincronizadorV5.2 - SINCRONIZADOR V5.2.1 - INICIANDO
+2026-01-22 11:40:23,006 - SincronizadorV5.2 - ============================================================
+2026-01-22 11:40:27,168 - SincronizadorV5.2 - MT5 conectado - Login: 1192325035, Server: ClearInvestimentos-DEMO
+2026-01-22 11:40:36,175 - SincronizadorV5.2 - Ciclo 10: 0 posicoes | 4.5ms
+2026-01-22 11:40:46,177 - SincronizadorV5.2 - Ciclo 20: 0 posicoes | 3.5ms
+2026-01-22 11:40:56,182 - SincronizadorV5.2 - Ciclo 30: 0 posicoes | 4.3ms
+2026-01-22 11:40:56,182 - SincronizadorV5.2 - Ciclo 30: 0 posicoes | 29.0s total
+2026-01-22 11:41:06,184 - SincronizadorV5.2 - Ciclo 40: 0 posicoes | 3.5ms
+2026-01-22 11:41:16,187 - SincronizadorV5.2 - Ciclo 50: 0 posicoes | 3.5ms
+2026-01-22 11:41:26,191 - SincronizadorV5.2 - Ciclo 60: 0 posicoes | 3.4ms
+2026-01-22 11:41:26,191 - SincronizadorV5.2 - Ciclo 60: 0 posicoes | 30.0s total
+2026-01-22 11:41:36,195 - SincronizadorV5.2 - Ciclo 70: 0 posicoes | 3.7ms
+2026-01-22 11:41:46,198 - SincronizadorV5.2 - Ciclo 80: 0 posicoes | 3.6ms
+2026-01-22 11:41:56,202 - SincronizadorV5.2 - Ciclo 90: 0 posicoes | 5.6ms
+2026-01-22 11:41:56,202 - SincronizadorV5.2 - Ciclo 90: 0 posicoes | 30.0s total
+2026-01-22 11:42:06,204 - SincronizadorV5.2 - Ciclo 100: 0 posicoes | 4.8ms
+2026-01-22 11:42:16,206 - SincronizadorV5.2 - Ciclo 110: 0 posicoes | 3.6ms
+2026-01-22 11:42:26,213 - SincronizadorV5.2 - Ciclo 120: 0 posicoes | 6.8ms
+2026-01-22 11:42:26,214 - SincronizadorV5.2 - Ciclo 120: 0 posicoes | 30.0s total
+2026-01-22 11:42:36,213 - SincronizadorV5.2 - Ciclo 130: 0 posicoes | 3.8ms
+2026-01-22 11:42:46,216 - SincronizadorV5.2 - Ciclo 140: 0 posicoes | 2.7ms
+2026-01-22 11:47:06,949 - SincronizadorV5.2 - Sistema verificado - OK
+2026-01-22 11:47:06,950 - SincronizadorV5.2 - ============================================================
+2026-01-22 11:47:06,950 - SincronizadorV5.2 - SINCRONIZADOR V5.2.1 - INICIANDO
+2026-01-22 11:47:06,950 - SincronizadorV5.2 - ============================================================
+2026-01-22 11:47:11,137 - SincronizadorV5.2 - MT5 conectado - Login: 1192325035, Server: ClearInvestimentos-DEMO
+2026-01-22 11:47:20,143 - SincronizadorV5.2 - Ciclo 10: 0 posicoes | 3.5ms
